@@ -1,0 +1,20 @@
+# Old pages from the previous website that Google still lists.
+# Send visitors to the matching part of the new one-page site.
+/menu        /#menus      301
+/menu/*      /#menus      301
+/menus       /#menus      301
+/menus/*     /#menus      301
+/gallery     /#gallery    301
+/gallery/*   /#gallery    301
+/contact     /#quote      301
+/contact/*   /#quote      301
+/contact-us  /#quote      301
+/contact-us/* /#quote     301
+/about       /#family     301
+/about/*     /#family     301
+/about-us    /#family     301
+/about-us/*  /#family     301
+/services    /#services   301
+/services/*  /#services   301
+# Any other old address goes to the home page instead of "Page not found".
+/*           /            301
