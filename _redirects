@@ -1,9 +1,6 @@
 # Old pages from the previous website that Google still lists.
-# Send visitors to the matching part of the new one-page site.
-/menu        /#menus      301
-/menu/*      /#menus      301
-/menus       /#menus      301
-/menus/*     /#menus      301
+/menus       /menu/       301
+/menus/*     /menu/       301
 /gallery     /#gallery    301
 /gallery/*   /#gallery    301
 /contact     /#quote      301
@@ -16,5 +13,18 @@
 /about-us/*  /#family     301
 /services    /#services   301
 /services/*  /#services   301
+/weddings    /wedding-catering/   301
+/wedding     /wedding-catering/   301
+/corporate   /corporate-catering/ 301
+# New pages: make sure the address without a final slash works too.
+/canape-catering  /canape-catering/  301
+/wedding-catering  /wedding-catering/  301
+/corporate-catering  /corporate-catering/  301
+/party-platters  /party-platters/  301
+/armenian-catering  /armenian-catering/  301
+/russian-ukrainian-catering  /russian-ukrainian-catering/  301
+/catering-mississauga  /catering-mississauga/  301
+/catering-toronto  /catering-toronto/  301
+/menu  /menu/  301
 # Any other old address goes to the home page instead of "Page not found".
 /*           /            301
