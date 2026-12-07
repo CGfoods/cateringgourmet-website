@@ -301,3 +301,6 @@ section.block{padding:88px 0}
   .bites-foot{padding:18px}
   .bites-foot .btn{width:100%}
 }
+.lux-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:36px}
+.lux-strip img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:16px;background:var(--sand)}
+@media (max-width:820px){.lux-strip{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:24px}.lux-strip img{border-radius:12px}}
